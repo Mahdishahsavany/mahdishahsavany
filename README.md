@@ -6,6 +6,7 @@ Currently learning Python and building programming projects.
 
 ## Skills
 - Python
+- Data Analyze
 - Git & GitHub
 
 ## Goals
