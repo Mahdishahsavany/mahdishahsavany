@@ -72,7 +72,7 @@ I'm focused on developing my career in **AI Engineering**, with a strong foundat
 
 - **Machine Learning:** Developing practical knowledge of machine learning concepts, algorithms, and evaluation techniques.
 - **Statistics:** Deepening my understanding of statistical concepts and their applications in data analysis and machine learning.
-- **PySpark:** Exploring distributed data processing and large-scale data workflows.
+- **PySide6:** Exploring distributed data processing and large-scale data workflows.
 - **Deep Learning:** A future learning focus as I progress toward more advanced AI systems.
 
 ## 🎓 Education & Training
