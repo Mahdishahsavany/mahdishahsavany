@@ -21,13 +21,42 @@ I'm focused on developing my career in **AI Engineering**, with a strong foundat
   <a href="mailto:mahdishahsavany@gmail.com" title="Email"><img alt="Email" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="30" align="center"/></a>
   <a href="https://github.com/Mahdishahsavany" title="GitHub"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="30" align="center"/></a>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" alt="Technologist" width="30" height="30" /> My Recent Projects
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" alt="Technologist" width="30" height="30" /> Projects
 
-1. [Breast Cancer Classification with KNN](https://github.com/Mahdishahsavany/breast_cancer_classification) — end-to-end, leakage-free classification pipeline with scikit-learn (98.25% test accuracy, 100% malignant precision, 95.24% malignant recall)
+<div align="center">
+
+### 🩺 [Breast Cancer Classification with KNN](https://github.com/Mahdishahsavany/breast_cancer_classification)
+
+End-to-end, leakage-free classification pipeline: stratified split, train-only scaling, three-method outlier analysis, K and distance-metric comparison.
+
+![Accuracy](https://img.shields.io/badge/Accuracy-98.25%25-2F81F7?style=for-the-badge&labelColor=1A1B27)
+![Precision](https://img.shields.io/badge/Malignant_Precision-100%25-38BDAE?style=for-the-badge&labelColor=1A1B27)
+![Recall](https://img.shields.io/badge/Malignant_Recall-95.24%25-BF91F3?style=for-the-badge&labelColor=1A1B27)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+<a href="https://github.com/Mahdishahsavany?tab=repositories"><img alt="Browse all repositories" src="https://img.shields.io/badge/Browse_All_Repositories-1A1B27?style=for-the-badge&logo=github&logoColor=70A5FD" height="34" /></a>
+
+</div>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="Hammer and Wrench" width="30" height="30" /> Languages and Tools
 
-[![My Skills](https://skillicons.dev/icons?i=py,pandas,numpy,matplotlib,sklearn,mysql,sqlite,qt,git,github,pycharm,vscode&perline=12)](#)
+[![My Skills](https://skillicons.dev/icons?i=py,sklearn,mysql,sqlite,qt,git,github,pycharm,vscode&perline=9)](#)
+
+<p>
+  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" height="28" />
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" height="28" />
+  <img alt="SciPy" src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" height="28" />
+  <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" height="28" />
+  <img alt="Seaborn" src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" height="28" />
+  <img alt="Plotly" src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" height="28" />
+  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" height="28" />
+  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" height="28" />
+  <img alt="Anaconda" src="https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white" height="28" />
+</p>
 
 | Area | Skills |
 | --- | --- |
@@ -72,7 +101,7 @@ I'm focused on developing my career in **AI Engineering**, with a strong foundat
 
 - **Machine Learning:** Developing practical knowledge of machine learning concepts, algorithms, and evaluation techniques.
 - **Statistics:** Deepening my understanding of statistical concepts and their applications in data analysis and machine learning.
-- **PySide6:** Learning Modern Desktop GUI Development with Python.
+- **PySpark:** Exploring distributed data processing and large-scale data workflows.
 - **Deep Learning:** A future learning focus as I progress toward more advanced AI systems.
 
 ## 🎓 Education & Training
@@ -87,30 +116,24 @@ I'm focused on developing my career in **AI Engineering**, with a strong foundat
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="Rocket" width="30" height="30" /> GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=Mahdishahsavany&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Mahdi's GitHub stats" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Mahdishahsavany&theme=tokyonight&hide_border=true&layout=compact&count_private=true" alt="Top languages" />
+  <img alt="Repositories" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMahdishahsavany&query=%24.public_repos&label=Repositories&logo=github&style=for-the-badge&color=2F81F7&labelColor=1A1B27" height="34" />
+  <img alt="Followers" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMahdishahsavany&query=%24.followers&label=Followers&logo=github&style=for-the-badge&color=38BDAE&labelColor=1A1B27" height="34" />
+  <img alt="Following" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMahdishahsavany&query=%24.following&label=Following&logo=github&style=for-the-badge&color=BF91F3&labelColor=1A1B27" height="34" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Mahdishahsavany&theme=tokyonight&hide_border=true&count_private=true" alt="Mahdi's current streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mahdishahsavany&theme=tokyonight" alt="Profile details" height="190" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mahdishahsavany&theme=tokyonight" alt="Repositories per language" height="190" />
 </p>
 
-### 📅 Daily Contribution Calendar
-
 <p align="center">
-  <img src="https://ghchart.rshah.org/2f81f7/Mahdishahsavany" alt="GitHub daily contribution calendar" width="95%" />
+  <img src="https://streak-stats.demolab.com/?user=Mahdishahsavany&theme=tokyonight&hide_border=true&count_private=true" alt="Current streak" />
 </p>
 
-### 🏆 GitHub Trophies
+### 📅 Daily Contribution Activity
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Mahdishahsavany&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="GitHub trophies" />
-</p>
-
-### 🔝 Top Contributed Repos
-
-<p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=Mahdishahsavany&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Top contributed repositories" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mahdishahsavany&theme=tokyo-night&hide_border=true&area=true&bg_color=1a1b27&custom_title=Daily%20Contribution%20Activity" alt="Daily contribution activity graph" width="95%" />
 </p>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="30" height="30" /> Connect With Me
